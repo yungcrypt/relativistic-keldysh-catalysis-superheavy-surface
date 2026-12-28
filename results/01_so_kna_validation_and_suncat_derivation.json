@@ -1,0 +1,547 @@
+{
+  "timestamp_utc": "2026-12-28T00:31:37.931020+00:00",
+  "math_validation": [
+    {
+      "case": "Pt(111)_open_d",
+      "e_gf_ev": 1.687698,
+      "e_matrix_ev": 1.693997,
+      "abs_err_ev": 0.006299,
+      "kk_mean_err_ev": 0.002004,
+      "uhp_pole_winding": 0.0
+    },
+    {
+      "case": "Au(111)_closed_d10",
+      "e_gf_ev": 2.564183,
+      "e_matrix_ev": 2.564647,
+      "abs_err_ev": 0.000465,
+      "kk_mean_err_ev": 0.002193,
+      "uhp_pole_winding": 0.0
+    },
+    {
+      "case": "Ir@Ag_SAA_sharp_SO",
+      "e_gf_ev": 0.514649,
+      "e_matrix_ev": 0.522505,
+      "abs_err_ev": 0.007856,
+      "kk_mean_err_ev": 0.010754,
+      "uhp_pole_winding": -0.0
+    }
+  ],
+  "dks_metals": {
+    "Fe": {
+      "Z": 26,
+      "n_d": 3,
+      "delta_so_ev": 0.1337,
+      "xi_d_ev": 0.0535,
+      "r_d_bohr": 1.3021,
+      "r_d_ratio_52_32": 1.0103
+    },
+    "Co": {
+      "Z": 27,
+      "n_d": 3,
+      "delta_so_ev": 0.1216,
+      "xi_d_ev": 0.0487,
+      "r_d_bohr": 1.6209,
+      "r_d_ratio_52_32": 1.0216
+    },
+    "Ni": {
+      "Z": 28,
+      "n_d": 3,
+      "delta_so_ev": 0.2273,
+      "xi_d_ev": 0.0909,
+      "r_d_bohr": 1.0624,
+      "r_d_ratio_52_32": 1.0089
+    },
+    "Cu": {
+      "Z": 29,
+      "n_d": 3,
+      "delta_so_ev": 0.217,
+      "xi_d_ev": 0.0868,
+      "r_d_bohr": 1.3987,
+      "r_d_ratio_52_32": 1.04
+    },
+    "Ru": {
+      "Z": 44,
+      "n_d": 4,
+      "delta_so_ev": 0.3012,
+      "xi_d_ev": 0.1205,
+      "r_d_bohr": 1.8379,
+      "r_d_ratio_52_32": 1.0223
+    },
+    "Rh": {
+      "Z": 45,
+      "n_d": 4,
+      "delta_so_ev": 0.3773,
+      "xi_d_ev": 0.1509,
+      "r_d_bohr": 1.6894,
+      "r_d_ratio_52_32": 1.0218
+    },
+    "Pd": {
+      "Z": 46,
+      "n_d": 4,
+      "delta_so_ev": 0.3573,
+      "xi_d_ev": 0.1429,
+      "r_d_bohr": 1.9529,
+      "r_d_ratio_52_32": 1.0515
+    },
+    "Ag": {
+      "Z": 47,
+      "n_d": 4,
+      "delta_so_ev": 0.4895,
+      "xi_d_ev": 0.1958,
+      "r_d_bohr": 1.6246,
+      "r_d_ratio_52_32": 1.0335
+    },
+    "Re": {
+      "Z": 75,
+      "n_d": 5,
+      "delta_so_ev": 0.678,
+      "xi_d_ev": 0.2712,
+      "r_d_bohr": 2.325,
+      "r_d_ratio_52_32": 1.0858
+    },
+    "Os": {
+      "Z": 76,
+      "n_d": 5,
+      "delta_so_ev": 0.8308,
+      "xi_d_ev": 0.3323,
+      "r_d_bohr": 2.1433,
+      "r_d_ratio_52_32": 1.0813
+    },
+    "Ir": {
+      "Z": 77,
+      "n_d": 5,
+      "delta_so_ev": 0.9957,
+      "xi_d_ev": 0.3983,
+      "r_d_bohr": 2.0007,
+      "r_d_ratio_52_32": 1.0787
+    },
+    "Pt": {
+      "Z": 78,
+      "n_d": 5,
+      "delta_so_ev": 1.1739,
+      "xi_d_ev": 0.4696,
+      "r_d_bohr": 1.8837,
+      "r_d_ratio_52_32": 1.0774
+    },
+    "Au": {
+      "Z": 79,
+      "n_d": 5,
+      "delta_so_ev": 1.3664,
+      "xi_d_ev": 0.5465,
+      "r_d_bohr": 1.7848,
+      "r_d_ratio_52_32": 1.0769
+    }
+  },
+  "suncat_20_audit": {
+    "M0_Classical_Linear": {
+      "k": 2,
+      "rms_all20_ev": 0.3553,
+      "rms_111_ev": 0.2786,
+      "rms_211_ev": 0.3983,
+      "loso_rms_ev": 0.3889,
+      "bic": -35.4,
+      "dBIC_vs_M0": 0.0,
+      "coeffs": [
+        0.9967,
+        0.5616
+      ]
+    },
+    "M1_Scalar_KNA_direct": {
+      "k": 2,
+      "rms_all20_ev": 0.2572,
+      "rms_111_ev": 0.2327,
+      "rms_211_ev": 0.2723,
+      "loso_rms_ev": 0.2881,
+      "bic": -48.33,
+      "dBIC_vs_M0": 12.92,
+      "coeffs": [
+        -0.3658,
+        0.6951
+      ]
+    },
+    "M2_SO_KNA_direct": {
+      "k": 2,
+      "rms_all20_ev": 0.2533,
+      "rms_111_ev": 0.2338,
+      "rms_211_ev": 0.2655,
+      "loso_rms_ev": 0.2833,
+      "bic": -48.94,
+      "dBIC_vs_M0": 13.53,
+      "coeffs": [
+        -0.3853,
+        0.6993
+      ]
+    },
+    "M3_Classical_plus_Scalar_KNA_Pauli": {
+      "k": 3,
+      "rms_all20_ev": 0.2378,
+      "rms_111_ev": 0.1823,
+      "rms_211_ev": 0.2684,
+      "loso_rms_ev": 0.275,
+      "bic": -48.47,
+      "dBIC_vs_M0": 13.07,
+      "coeffs": [
+        -0.0018,
+        0.1915,
+        0.5487
+      ]
+    },
+    "M4_Classical_plus_SO_KNA_microscopic": {
+      "k": 3,
+      "rms_all20_ev": 0.2284,
+      "rms_111_ev": 0.1797,
+      "rms_211_ev": 0.2557,
+      "loso_rms_ev": 0.2648,
+      "bic": -50.09,
+      "dBIC_vs_M0": 14.68,
+      "coeffs": [
+        0.0046,
+        0.2065,
+        0.5468
+      ]
+    },
+    "M5_Classical_plus_SO_KNA_and_node": {
+      "k": 4,
+      "rms_all20_ev": 0.2283,
+      "rms_111_ev": 0.1804,
+      "rms_211_ev": 0.2553,
+      "loso_rms_ev": 0.2793,
+      "bic": -47.1,
+      "dBIC_vs_M0": 11.7,
+      "coeffs": [
+        0.0151,
+        0.2155,
+        0.0188,
+        0.5341
+      ]
+    },
+    "M6_Classical_plus_SO_KNA_Pauli_and_SOshift": {
+      "k": 4,
+      "rms_all20_ev": 0.2757,
+      "rms_111_ev": 0.2072,
+      "rms_211_ev": 0.3131,
+      "loso_rms_ev": 0.3391,
+      "bic": -39.56,
+      "dBIC_vs_M0": 4.16,
+      "coeffs": [
+        0.5036,
+        0.544,
+        0.289,
+        2.2315
+      ]
+    }
+  },
+  "step_edge_quenching": [
+    {
+      "pair": "Ru->Os",
+      "h_d": 0.3,
+      "facets": {
+        "111": {
+          "dE_OH_5d_minus_4d_ev": 0.4294,
+          "dDecouple_5d_minus_4d_ev": 0.3401,
+          "eps_d_5d_ev": -1.95
+        },
+        "100": {
+          "dE_OH_5d_minus_4d_ev": 0.0875,
+          "dDecouple_5d_minus_4d_ev": 0.2143,
+          "eps_d_5d_ev": -0.842
+        },
+        "211": {
+          "dE_OH_5d_minus_4d_ev": 0.0779,
+          "dDecouple_5d_minus_4d_ev": 0.2136,
+          "eps_d_5d_ev": -0.7886
+        }
+      },
+      "step_quench_211_minus_111_ev": -0.3515
+    },
+    {
+      "pair": "Rh->Ir",
+      "h_d": 0.2,
+      "facets": {
+        "111": {
+          "dE_OH_5d_minus_4d_ev": 0.3358,
+          "dDecouple_5d_minus_4d_ev": 0.307,
+          "eps_d_5d_ev": -2.11
+        },
+        "100": {
+          "dE_OH_5d_minus_4d_ev": 0.1425,
+          "dDecouple_5d_minus_4d_ev": 0.2687,
+          "eps_d_5d_ev": -1.276
+        },
+        "211": {
+          "dE_OH_5d_minus_4d_ev": 0.1289,
+          "dDecouple_5d_minus_4d_ev": 0.2658,
+          "eps_d_5d_ev": -1.1986
+        }
+      },
+      "step_quench_211_minus_111_ev": -0.2069
+    },
+    {
+      "pair": "Pd->Pt",
+      "h_d": 0.1,
+      "facets": {
+        "111": {
+          "dE_OH_5d_minus_4d_ev": 0.3557,
+          "dDecouple_5d_minus_4d_ev": 0.3332,
+          "eps_d_5d_ev": -2.25
+        },
+        "100": {
+          "dE_OH_5d_minus_4d_ev": 0.3865,
+          "dDecouple_5d_minus_4d_ev": 0.3654,
+          "eps_d_5d_ev": -1.866
+        },
+        "211": {
+          "dE_OH_5d_minus_4d_ev": 0.3817,
+          "dDecouple_5d_minus_4d_ev": 0.3631,
+          "eps_d_5d_ev": -1.7758
+        }
+      },
+      "step_quench_211_minus_111_ev": 0.026
+    },
+    {
+      "pair": "Ag->Au",
+      "h_d": 0.0,
+      "facets": {
+        "111": {
+          "dE_OH_5d_minus_4d_ev": 0.9393,
+          "dDecouple_5d_minus_4d_ev": 1.0062,
+          "eps_d_5d_ev": -3.56
+        },
+        "100": {
+          "dE_OH_5d_minus_4d_ev": 0.9391,
+          "dDecouple_5d_minus_4d_ev": 1.0016,
+          "eps_d_5d_ev": -3.56
+        },
+        "211": {
+          "dE_OH_5d_minus_4d_ev": 0.9372,
+          "dDecouple_5d_minus_4d_ev": 0.9961,
+          "eps_d_5d_ev": -3.56
+        }
+      },
+      "step_quench_211_minus_111_ev": -0.0021
+    }
+  ],
+  "fcc111_9_audit": {
+    "M0_Classical": {
+      "rms_ev": 0.4101,
+      "bic": -11.65
+    },
+    "M1_SO_KNA_direct_only": {
+      "rms_ev": 0.2062,
+      "bic": -24.03,
+      "dBIC_vs_M0": 12.37
+    },
+    "M2_Classical_plus_Scalar_KNA": {
+      "rms_ev": 0.1875,
+      "bic": -23.54,
+      "dBIC_vs_M0": 11.89
+    },
+    "M3_Classical_plus_SO_KNA": {
+      "rms_ev": 0.1854,
+      "bic": -23.74,
+      "dBIC_vs_M0": 12.09
+    }
+  },
+  "suncat_surface_details": [
+    {
+      "metal": "Ni",
+      "facet": "111",
+      "dft_e_oh": 0.175,
+      "dft_e_co": -1.11,
+      "kna_scalar_oh": 0.66395,
+      "kna_so_oh": 0.66372,
+      "kna_so_pauli": 0.75024,
+      "kna_so_minus_scalar_oh": -0.00023
+    },
+    {
+      "metal": "Cu",
+      "facet": "111",
+      "dft_e_oh": 0.535,
+      "dft_e_co": -0.16,
+      "kna_scalar_oh": 0.76163,
+      "kna_so_oh": 0.76063,
+      "kna_so_pauli": 0.76063,
+      "kna_so_minus_scalar_oh": -0.001
+    },
+    {
+      "metal": "Ru",
+      "facet": "111",
+      "dft_e_oh": -0.035,
+      "dft_e_co": -1.44,
+      "kna_scalar_oh": 0.98498,
+      "kna_so_oh": 0.98715,
+      "kna_so_pauli": 1.57827,
+      "kna_so_minus_scalar_oh": 0.00217
+    },
+    {
+      "metal": "Rh",
+      "facet": "111",
+      "dft_e_oh": 0.275,
+      "dft_e_co": -1.4,
+      "kna_scalar_oh": 1.24829,
+      "kna_so_oh": 1.25616,
+      "kna_so_pauli": 1.61021,
+      "kna_so_minus_scalar_oh": 0.00787
+    },
+    {
+      "metal": "Pd",
+      "facet": "111",
+      "dft_e_oh": 0.775,
+      "dft_e_co": -1.19,
+      "kna_scalar_oh": 1.35188,
+      "kna_so_oh": 1.36572,
+      "kna_so_pauli": 1.5372,
+      "kna_so_minus_scalar_oh": 0.01384
+    },
+    {
+      "metal": "Ag",
+      "facet": "111",
+      "dft_e_oh": 1.025,
+      "dft_e_co": 0.25,
+      "kna_scalar_oh": 1.77707,
+      "kna_so_oh": 1.77657,
+      "kna_so_pauli": 1.77657,
+      "kna_so_minus_scalar_oh": -0.0005
+    },
+    {
+      "metal": "Pt",
+      "facet": "111",
+      "dft_e_oh": 0.81,
+      "dft_e_co": -1.04,
+      "kna_scalar_oh": 1.69074,
+      "kna_so_oh": 1.7214,
+      "kna_so_pauli": 2.02616,
+      "kna_so_minus_scalar_oh": 0.03066
+    },
+    {
+      "metal": "Au",
+      "facet": "111",
+      "dft_e_oh": 1.305,
+      "dft_e_co": 0.3,
+      "kna_scalar_oh": 2.71762,
+      "kna_so_oh": 2.71583,
+      "kna_so_pauli": 2.71583,
+      "kna_so_minus_scalar_oh": -0.00179
+    },
+    {
+      "metal": "Fe",
+      "facet": "211",
+      "dft_e_oh": -0.365,
+      "dft_e_co": -1.327,
+      "kna_scalar_oh": 0.41521,
+      "kna_so_oh": 0.41625,
+      "kna_so_pauli": 0.8382,
+      "kna_so_minus_scalar_oh": 0.00104
+    },
+    {
+      "metal": "Co",
+      "facet": "211",
+      "dft_e_oh": -0.075,
+      "dft_e_co": -1.337,
+      "kna_scalar_oh": 0.52698,
+      "kna_so_oh": 0.52849,
+      "kna_so_pauli": 0.77868,
+      "kna_so_minus_scalar_oh": 0.00151
+    },
+    {
+      "metal": "Ni",
+      "facet": "211",
+      "dft_e_oh": 0.09,
+      "dft_e_co": -1.487,
+      "kna_scalar_oh": 0.61369,
+      "kna_so_oh": 0.61661,
+      "kna_so_pauli": 0.71914,
+      "kna_so_minus_scalar_oh": 0.00292
+    },
+    {
+      "metal": "Cu",
+      "facet": "211",
+      "dft_e_oh": 0.465,
+      "dft_e_co": -0.457,
+      "kna_scalar_oh": 0.76099,
+      "kna_so_oh": 0.76045,
+      "kna_so_pauli": 0.76045,
+      "kna_so_minus_scalar_oh": -0.00054
+    },
+    {
+      "metal": "Ru",
+      "facet": "211",
+      "dft_e_oh": -0.05,
+      "dft_e_co": -1.757,
+      "kna_scalar_oh": 0.46419,
+      "kna_so_oh": 0.46692,
+      "kna_so_pauli": 1.36339,
+      "kna_so_minus_scalar_oh": 0.00273
+    },
+    {
+      "metal": "Rh",
+      "facet": "211",
+      "dft_e_oh": 0.14,
+      "dft_e_co": -1.667,
+      "kna_scalar_oh": 0.6884,
+      "kna_so_oh": 0.6972,
+      "kna_so_pauli": 1.36472,
+      "kna_so_minus_scalar_oh": 0.0088
+    },
+    {
+      "metal": "Pd",
+      "facet": "211",
+      "dft_e_oh": 0.79,
+      "dft_e_co": -1.517,
+      "kna_scalar_oh": 0.95171,
+      "kna_so_oh": 0.97284,
+      "kna_so_pauli": 1.32329,
+      "kna_so_minus_scalar_oh": 0.02113
+    },
+    {
+      "metal": "Ag",
+      "facet": "211",
+      "dft_e_oh": 1.055,
+      "dft_e_co": 0.133,
+      "kna_scalar_oh": 1.78021,
+      "kna_so_oh": 1.77802,
+      "kna_so_pauli": 1.77802,
+      "kna_so_minus_scalar_oh": -0.00219
+    },
+    {
+      "metal": "Re",
+      "facet": "211",
+      "dft_e_oh": -0.75,
+      "dft_e_co": -1.987,
+      "kna_scalar_oh": 0.21538,
+      "kna_so_oh": 0.23816,
+      "kna_so_pauli": 1.6332,
+      "kna_so_minus_scalar_oh": 0.02278
+    },
+    {
+      "metal": "Ir",
+      "facet": "211",
+      "dft_e_oh": -0.02,
+      "dft_e_co": -2.067,
+      "kna_scalar_oh": 0.75377,
+      "kna_so_oh": 0.82611,
+      "kna_so_pauli": 1.71591,
+      "kna_so_minus_scalar_oh": 0.07234
+    },
+    {
+      "metal": "Pt",
+      "facet": "211",
+      "dft_e_oh": 0.66,
+      "dft_e_co": -1.627,
+      "kna_scalar_oh": 1.10655,
+      "kna_so_oh": 1.35457,
+      "kna_so_pauli": 1.80699,
+      "kna_so_minus_scalar_oh": 0.24802
+    },
+    {
+      "metal": "Au",
+      "facet": "211",
+      "dft_e_oh": 1.305,
+      "dft_e_co": -0.167,
+      "kna_scalar_oh": 2.71856,
+      "kna_so_oh": 2.71521,
+      "kna_so_pauli": 2.71521,
+      "kna_so_minus_scalar_oh": -0.00335
+    }
+  ]
+}

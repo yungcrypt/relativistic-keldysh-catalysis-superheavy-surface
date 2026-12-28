@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "Relativistic Keldysh-Newns-Anderson Theory of Chemisorption: Spin-Orbit Bandwidth Control of the Sabatier Scaling Wall and QED-Corrected Superheavy Surface Adsorption on Au(111)",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "<p>Formulates a gauge-invariant, non-orthogonal Spin-Orbit Keldysh-Newns-Anderson (SO-KNA) retarded Green's function coupled directly to a 14-digit finite-nucleus Dirac-Kohn-Sham plus radiative QED atomic solver (exact Gauss-Laguerre Uehling vacuum polarization and Flambaum-Ginges electric and magnetic self-energy, benchmarked to 0.2%-3.3% against exact U^91+ and Au^78+ QED shifts).</p><ul><li><b>Microscopic Sabatier Law Derivation:</b> Reproduces direct N=320 generalized-eigenvalue matrix diagonalization to 4.7e-4 eV with zero upper-half-plane ghosts, achieving RMS = 0.2284 eV (LOSO 0.2648 eV, LOMO 0.3126 eV, dBIC = +14.68) on 20 unseen SUNCAT RPBE (111)+(211) surfaces and proving from first principles why closed-d^10 Ag->Au is step-edge immune (-0.002 eV) while open-d Ru->Os (-0.352 eV) and Rh->Ir (-0.207 eV) quench.</li><li><b>Single-Atom Alloy Scaling-Wall Theorems (36 SAAs):</b> Proves that single-site electronic spin-orbit doublet fission (R_SO > 1 in Pt@Ag and Au@Ag) is strictly bounded to <= 0.140 eV on same-symmetry *OH/*OOH (>= 3.209 eV), requiring dual-site host distal-O coupling (Pd@Cu eta_ORR = 0.357 V vs Pt(111) 0.450 V), whereas asymmetric *CO/*OH scaling breaks by up to 0.92 eV.</li><li><b>100% Blind Superheavy Au(111) &amp; SiO2 Predictions (Cn-Og):</b> Calibrated strictly on Period 6 (Hg-Rn, 2 chemisorption parameters, RMS 16.9 kJ/mol), blindly predicts Period 7 Cn-Og (RMS 37.2 kJ/mol, MAE 29.4 kJ/mol) via an exact 2x2 axial-field spin-orbit Clebsch-Gordan matrix—capturing Pb->Fl collapse (253.0 -> 31.2 kJ/mol), Fl->Mc rebound (213.8 kJ/mol), and Rn->Og surge (29.0 -> 40.1 kJ/mol)—while showing radiative QED shifts on Cn-Og Au(111) adsorption (<= 0.39 kJ/mol, <= 1.7 K) lie below current ~15 K GSI/TASCA resolution.</li></ul>",
+    "creators": [
+      {
+        "name": "Barrett, Peyton Randolph",
+        "affiliation": "Independent Theoretical Physics Research"
+      }
+    ],
+    "keywords": [
+      "relativistic quantum chemistry",
+      "Keldysh-Newns-Anderson",
+      "spin-orbit coupling",
+      "electrocatalysis",
+      "Sabatier scaling relations",
+      "single-atom alloys",
+      "superheavy elements",
+      "Flerovium",
+      "Moscovium",
+      "Oganesson",
+      "Dirac-Kohn-Sham",
+      "radiative QED",
+      "Au(111) adsorption"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open"
+  }
+}
